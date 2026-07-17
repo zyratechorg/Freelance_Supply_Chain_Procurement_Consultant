@@ -1,5 +1,19 @@
 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="#2563EB" stroke-width="2" stroke-linejoin="round"/>
-  <path d="M2 17L12 22L22 17" stroke="#2563EB" stroke-width="2" stroke-linejoin="round"/>
-  <path d="M2 12L12 17L22 12" stroke="#2563EB" stroke-width="2" stroke-linejoin="round"/>
+  <defs>
+    <linearGradient id="logo-top-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14B8A6" />
+      <stop offset="100%" stop-color="#2DD4BF" />
+    </linearGradient>
+    <linearGradient id="logo-left-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#60A5FA" />
+    </linearGradient>
+    <linearGradient id="logo-right-grad" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#0F766E" />
+    </linearGradient>
+  </defs>
+  <path d="M12 2L20 6.5L12 11L4 6.5Z" fill="url(#logo-top-grad)" />
+  <path d="M3 9.5L11 14V22.5L3 18Z" fill="url(#logo-left-grad)" />
+  <path d="M13 14L21 9.5V18L13 22.5Z" fill="url(#logo-right-grad)" />
 </svg>

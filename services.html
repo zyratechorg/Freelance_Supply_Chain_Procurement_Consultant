@@ -34,14 +34,27 @@
     <nav class="navbar navbar-expand-xl navbar-custom fixed-top">
       <div class="container">
         <a class="navbar-brand navbar-brand-custom" href="index.html">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="me-2 d-inline-block align-text-top" style="vertical-align: middle;">
-            <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
-            <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
-            <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="me-2 d-inline-block align-text-top" style="vertical-align: middle;">
+            <defs>
+              <linearGradient id="logo-top-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#14B8A6" />
+                <stop offset="100%" stop-color="#2DD4BF" />
+              </linearGradient>
+              <linearGradient id="logo-left-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#2563EB" />
+                <stop offset="100%" stop-color="#60A5FA" />
+              </linearGradient>
+              <linearGradient id="logo-right-grad" x1="100%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#06B6D4" />
+                <stop offset="100%" stop-color="#0F766E" />
+              </linearGradient>
+            </defs>
+            <path d="M12 2L20 6.5L12 11L4 6.5Z" fill="url(#logo-top-grad)" />
+            <path d="M3 9.5L11 14V22.5L3 18Z" fill="url(#logo-left-grad)" />
+            <path d="M13 14L21 9.5V18L13 22.5Z" fill="url(#logo-right-grad)" />
           </svg>
-          SupplyPro
-          
-        </a>
+            <span class="brand-text-supply">Supply</span><span class="brand-text-pro">Pro</span>
+          </a>
         
         <div class="d-flex align-items-center d-xl-none">
           <button class="theme-toggle-btn me-2" id="themeToggleMobile" aria-label="Toggle Light/Dark Theme">
@@ -113,7 +126,7 @@
   </div>
 
   <!-- Inner Page Banner -->
-  <section class="section-padding position-relative overflow-hidden d-flex align-items-center" style="background: linear-gradient(rgba(10, 15, 26, 0.85), rgba(10, 15, 26, 0.85)), url('https://images.unsplash.com/photo-1586528116311-ad8ed7c50a63?auto=format&fit=crop&q=80&w=1920') center/cover no-repeat; padding-top: 160px; padding-bottom: 80px; border-bottom: 1px solid var(--border-color);">
+  <section class="section-padding position-relative overflow-hidden d-flex align-items-center" style="background: linear-gradient(rgba(10, 15, 26, 0.85), rgba(10, 15, 26, 0.85)), url('https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&q=80&w=1920') center/cover no-repeat; padding-top: 160px; padding-bottom: 80px; border-bottom: 1px solid var(--border-color);">
     <div class="container reveal-up position-relative z-1 text-center">
       <span class="section-subtitle">Operational Solutions</span>
       <h1 class="display-4 fw-bold text-white">Consulting Disciplines</h1>
@@ -250,18 +263,32 @@
     <div class="container">
       <div class="row g-5 mb-5">
         <div class="col-lg-4 col-md-6">
-          <a class="navbar-brand navbar-brand-custom mb-3 d-inline-block text-white" href="index.html">
+          <a class="navbar-brand navbar-brand-custom mb-3 d-inline-block" href="index.html">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="me-2 d-inline-block align-text-top" style="vertical-align: middle;">
-              <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
-              <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
-              <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
-            </svg>
-            SupplyPro
+            <defs>
+              <linearGradient id="logo-top-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#14B8A6" />
+                <stop offset="100%" stop-color="#2DD4BF" />
+              </linearGradient>
+              <linearGradient id="logo-left-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#2563EB" />
+                <stop offset="100%" stop-color="#60A5FA" />
+              </linearGradient>
+              <linearGradient id="logo-right-grad" x1="100%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#06B6D4" />
+                <stop offset="100%" stop-color="#0F766E" />
+              </linearGradient>
+            </defs>
+            <path d="M12 2L20 6.5L12 11L4 6.5Z" fill="url(#logo-top-grad)" />
+            <path d="M3 9.5L11 14V22.5L3 18Z" fill="url(#logo-left-grad)" />
+            <path d="M13 14L21 9.5V18L13 22.5Z" fill="url(#logo-right-grad)" />
+          </svg>
+            <span class="brand-text-supply">Supply</span><span class="brand-text-pro">Pro</span>
           </a>
           <p class="text-secondary-custom mb-4" style="font-size: 0.9rem;">Helping manufacturing and retail businesses reduce procurement costs, improve supplier performance, and create smarter supply chain strategies.</p>
           <div class="d-flex gap-3">
             <a href="#" class="text-secondary-custom" aria-label="LinkedIn"><i class="fab fa-linkedin fa-lg"></i></a>
-            <a href="#" class="text-secondary-custom" aria-label="Twitter"><i class="fab fa-twitter fa-lg"></i></a>
+            <a href="#" class="text-secondary-custom" aria-label="Twitter"><i class="fab fa-x-twitter fa-lg"></i></a>
             <a href="#" class="text-secondary-custom" aria-label="Facebook"><i class="fab fa-facebook fa-lg"></i></a>
           </div>
         </div>
