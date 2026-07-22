@@ -17,7 +17,7 @@
   --bg-card: #111827;
   --text-primary: #F8FAFC;
   --text-secondary: #94A3B8;
-  --text-muted: #64748B;
+  --text-muted: #8A99AD;
   --accent-blue: #2563EB;
   --accent-teal: #14B8A6;
   --border-color: rgba(255, 255, 255, 0.08);
@@ -100,6 +100,10 @@ h1, h2, h3, h4, h5, h6 {
 
 .text-secondary-custom {
   color: var(--text-secondary);
+}
+
+.text-muted {
+  color: var(--text-muted) !important;
 }
 
 /* Sticky Navbar Styling */
@@ -1331,4 +1335,18 @@ select option {
 .inner-hero-section .container {
   position: relative;
   z-index: 3;
+}
+
+.inner-hero-section .section-subtitle {
+  color: #2DD4BF !important;
+}
+
+.inner-hero-section h1,
+.inner-hero-section .display-4 {
+  color: #FFFFFF !important;
+}
+
+.inner-hero-section p,
+.inner-hero-section .lead {
+  color: rgba(255, 255, 255, 0.9) !important;
 }
